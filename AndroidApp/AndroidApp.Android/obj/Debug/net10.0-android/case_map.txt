@@ -1,0 +1,8 @@
+drawable\avalonia_anim;drawable\avalonia_anim
+drawable\icon;drawable\Icon
+drawable\splash_screen;drawable\splash_screen
+drawable\widget_background;drawable\widget_background
+layout\widget_layout;layout\widget_layout
+values\colors;values\colors
+values\styles;values\styles
+xml\app_widget_info;xml\app_widget_info

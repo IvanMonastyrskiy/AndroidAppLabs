@@ -1,0 +1,43 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             xmlns:views="using:AndroidApp.Views"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.NotificationsPage"
+             x:DataType="vm:NotificationsViewModel">
+    <Design.DataContext>
+        <vm:NotificationsViewModel />
+    </Design.DataContext>
+
+    <UserControl.Styles>
+        <Style Selector="Button.w">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+        </Style>
+    </UserControl.Styles>
+
+    <Grid>
+        <ScrollViewer>
+            <StackPanel Margin="16" Spacing="8">
+                <TextBlock Text="Системные уведомления" FontSize="20" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" />
+
+                <TextBlock Text="Заголовок:" />
+                <TextBox Text="{Binding Title}" />
+                <TextBlock Text="Текст:" />
+                <TextBox Text="{Binding Text}" AcceptsReturn="True" TextWrapping="Wrap" MinHeight="80" />
+
+                <Button Classes="w" Content="Простое уведомление" Command="{Binding ShowSimpleCommand}" />
+                <Button Classes="w" Content="С кнопками" Command="{Binding ShowWithButtonsCommand}" />
+                <Button Classes="w" Content="С длинным текстом" Command="{Binding ShowLongTextCommand}" />
+                <Button Classes="w" Content="С большой картинкой" Command="{Binding ShowBigPictureCommand}" />
+                <Button Classes="w" Content="В стиле Inbox" Command="{Binding ShowInboxCommand}" />
+                <Button Classes="w" Content="Убрать все уведомления" Command="{Binding CancelAllCommand}" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <views:NotificationOverlay />
+    </Grid>
+</UserControl>

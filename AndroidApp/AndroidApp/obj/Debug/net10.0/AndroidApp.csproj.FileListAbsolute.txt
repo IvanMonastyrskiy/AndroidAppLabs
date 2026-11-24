@@ -1,0 +1,15 @@
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.csproj.AssemblyReference.cache
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\Avalonia\Resources.Inputs.cache
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\Avalonia\resources
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.AssemblyInfoInputs.cache
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.AssemblyInfo.cs
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.csproj.CoreCompileInputs.cache
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\bin\Debug\net10.0\AndroidApp.deps.json
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\bin\Debug\net10.0\AndroidApp.dll
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\bin\Debug\net10.0\AndroidApp.pdb
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.dll
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\refint\AndroidApp.dll
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.pdb
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\ref\AndroidApp.dll
+D:\AndroidApp\AndroidApp\AndroidApp\AndroidApp\obj\Debug\net10.0\AndroidApp.csproj.Up2Date

@@ -1,0 +1,77 @@
+
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             mc:Ignorable="d"
+             d:DesignWidth="400"
+             d:DesignHeight="700"
+             x:Class="AndroidApp.Views.MapsPage"
+             x:DataType="vm:MapsViewModel">
+
+    <UserControl.Styles>
+        <Style Selector="Button">
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+        </Style>
+    </UserControl.Styles>
+
+    <ScrollViewer>
+        <StackPanel Margin="16" Spacing="12">
+
+            <TextBlock Text="Поиск на Google-картах"
+                       FontSize="22"
+                       FontWeight="SemiBold"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Способ поиска"
+                       FontWeight="SemiBold"/>
+
+            <CheckBox Content="Искать по координатам"
+                      IsChecked="{Binding UseCoordinates}"/>
+
+            <StackPanel Spacing="8"
+                        IsVisible="{Binding !UseCoordinates}">
+
+                <TextBlock Text="Введите адрес:"/>
+
+                <TextBox Text="{Binding Address}"
+                         Watermark="Например: Красная площадь, Москва"/>
+
+            </StackPanel>
+
+            <StackPanel Spacing="8"
+                        IsVisible="{Binding UseCoordinates}">
+
+                <TextBlock Text="Широта:"/>
+
+                <TextBox Text="{Binding Latitude}"
+                         Watermark="Например: 55.7539"/>
+
+                <TextBlock Text="Долгота:"/>
+
+                <TextBox Text="{Binding Longitude}"
+                         Watermark="Например: 37.6208"/>
+
+            </StackPanel>
+
+            <Button Content="Найти на карте"
+                    Command="{Binding SearchCommand}"/>
+
+            <Button Content="Просмотр улиц (Street View)"
+                    Command="{Binding StreetViewCommand}"/>
+
+            <Border Padding="12"
+                    CornerRadius="8"
+                    Background="#18808080">
+
+                <TextBlock Text="{Binding Status}"
+                           TextWrapping="Wrap"/>
+
+            </Border>
+
+        </StackPanel>
+    </ScrollViewer>
+
+</UserControl>

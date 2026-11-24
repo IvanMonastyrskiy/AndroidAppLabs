@@ -1,0 +1,899 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AndroidApp\\AndroidApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\productspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\productspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\productsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\productsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\mywidgetprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\mywidgetprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\resources\\xml\\app_widget_info.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\resources\\xml\\app_widget_info.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\resources\\layout\\widget_layout.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\resources\\layout\\widget_layout.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\resources\\drawable\\widget_background.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\resources\\drawable\\widget_background.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\resources\\drawable\\splash_screen.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\resources\\drawable\\splash_screen.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\productspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\productspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\androiddialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\androiddialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\dialogsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\dialogsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\androidmapplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\androidmapplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\mapsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\mapsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\services\\imapplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\services\\imapplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\dialogspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\dialogspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\dialogspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\dialogspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\mapspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\mapspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\mapspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\mapspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\game.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\game.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\androidapp.android.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\androidapp.android.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\androidapp.android.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\androidapp.android.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\services\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\services\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\skyview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\skyview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\skypage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\skypage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\skypage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\skypage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\androidnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\androidnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp.android\\notificationactionreceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC79B56F-836B-0AA9-FA18-DC98B307921C}|AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj|solutionrelative:androidapp\\androidapp.android\\notificationactionreceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\notificationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\notificationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\notifyviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\notifyviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\matrixpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\matrixpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\notificationspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\notificationspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\matrixpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\matrixpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\v_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\v_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\v.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\v.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\gameviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\gameviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\tileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\tileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\game.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\game.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\matrixviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\matrixviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\cellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\cellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\services\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\services\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\notificationspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\notificationspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\v.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\v.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\mainview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\mainview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\notificationoverlay.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\notificationoverlay.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\androidapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\androidapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\views\\notificationoverlay.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\views\\notificationoverlay.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|d:\\androidapp\\androidapp\\androidapp\\androidapp\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F5DA6FD0-406A-9190-324A-8420F201D26D}|AndroidApp\\AndroidApp\\AndroidApp.csproj|solutionrelative:androidapp\\androidapp\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\ProductsViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\ProductsViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\ProductsViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\ProductsViewModel.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwC8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:18:33.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyWidgetProvider.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\MyWidgetProvider.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\MyWidgetProvider.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\MyWidgetProvider.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\MyWidgetProvider.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:16:24.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "app_widget_info.xml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\xml\\app_widget_info.xml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\Resources\\xml\\app_widget_info.xml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\xml\\app_widget_info.xml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\Resources\\xml\\app_widget_info.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-24T18:15:59.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "widget_background.xml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\drawable\\widget_background.xml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\Resources\\drawable\\widget_background.xml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\drawable\\widget_background.xml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\Resources\\drawable\\widget_background.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-24T18:15:27.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "widget_layout.xml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\layout\\widget_layout.xml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\Resources\\layout\\widget_layout.xml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\layout\\widget_layout.xml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\Resources\\layout\\widget_layout.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-24T18:14:42.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:17:58.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsPage.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T18:18:48.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "splash_screen.xml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\drawable\\splash_screen.xml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\Resources\\drawable\\splash_screen.xml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\Resources\\drawable\\splash_screen.xml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\Resources\\drawable\\splash_screen.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-24T18:28:59.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainView.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MainView.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MainView.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MainView.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MainView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-13T10:53:36.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductsPage.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\ProductsPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:19:11.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AndroidDialogService.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidDialogService.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\AndroidDialogService.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidDialogService.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\AndroidDialogService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswDwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:11:37.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AndroidMapPlatform.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidMapPlatform.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\AndroidMapPlatform.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidMapPlatform.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\AndroidMapPlatform.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:11:17.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IMapPlatform.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\IMapPlatform.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Services\\IMapPlatform.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\IMapPlatform.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Services\\IMapPlatform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:06:48.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T11:27:18.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DialogsViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\DialogsViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\DialogsViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\DialogsViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\DialogsViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:09:53.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MapsViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\MapsViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\MapsViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\MapsViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\MapsViewModel.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswDkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:08:09.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDialogService.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\IDialogService.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Services\\IDialogService.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\IDialogService.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Services\\IDialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:07:04.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DialogsPage.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T17:10:12.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DialogsPage.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\DialogsPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:10:27.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\MainActivity.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\MainActivity.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\MainActivity.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:20:09.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MapsPage.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MapsPage.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MapsPage.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MapsPage.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MapsPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:09:05.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MapsPage.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MapsPage.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MapsPage.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MapsPage.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MapsPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-17T17:08:48.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Game.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\Game.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\Game.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\Game.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\Game.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T06:20:03.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AndroidApp.Android",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-17T17:13:23.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AndroidApp.Android.csproj",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\AndroidApp.Android.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-17T17:13:13.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SkyPage.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\SkyPage.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\SkyPage.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\SkyPage.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\SkyPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-27T11:45:01.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SkyView.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\SkyView.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\SkyView.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\SkyView.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\SkyView.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T11:44:25.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MatrixPage.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-20T14:14:15.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "NotifyViewModelBase.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\NotifyViewModelBase.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\NotifyViewModelBase.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\NotifyViewModelBase.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\NotifyViewModelBase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T17:04:45.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\INotificationService.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Services\\INotificationService.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\INotificationService.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Services\\INotificationService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:03:57.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SkyPage.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\SkyPage.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\SkyPage.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\SkyPage.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\SkyPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T11:45:28.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NotificationsViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\NotificationsViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\NotificationsViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\NotificationsViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\NotificationsViewModel.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswDAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:15:12.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NotificationActionReceiver.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\NotificationActionReceiver.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\NotificationActionReceiver.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\NotificationActionReceiver.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\NotificationActionReceiver.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:19:56.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AndroidNotificationService.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidNotificationService.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp.Android\\AndroidNotificationService.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.Android\\AndroidNotificationService.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp.Android\\AndroidNotificationService.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAuwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:18:55.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NotificationsPage.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-20T14:16:44.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MatrixPage.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MatrixPage.axaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:14:33.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MainWindow.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-14T05:27:06.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "V_ViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\V_ViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\V_ViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\V_ViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\V_ViewModel.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAQwFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T11:23:01.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "V.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\V.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\V.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\V.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\V.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-14T05:35:04.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GameViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\GameViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\GameViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\GameViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\GameViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA6wBUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T06:07:21.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TileViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\TileViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\TileViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\TileViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\TileViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:09:47.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Game.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\Game.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\Game.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\Game.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\Game.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-14T06:19:08.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MatrixViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\MatrixViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\MatrixViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\MatrixViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\MatrixViewModel.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAACUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:13:19.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CellViewModel.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\CellViewModel.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\CellViewModel.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\CellViewModel.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\CellViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:12:52.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\AppSettings.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Services\\AppSettings.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Services\\AppSettings.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Services\\AppSettings.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwD8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:04:29.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:23:07.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "NotificationsPage.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\NotificationsPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:17:04.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "V.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\V.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\V.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\V.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\V.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T11:22:20.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MainView.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MainView.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\MainView.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\MainView.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\MainView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T11:27:31.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "NotificationOverlay.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-13T17:05:16.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AndroidApp.csproj",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.csproj",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\AndroidApp.csproj",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp.csproj",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\AndroidApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-14T05:34:34.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ViewLocator.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewLocator.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\ViewLocator.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\ViewLocator.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\ViewLocator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T12:14:58.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "App.axaml",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\App.axaml",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\App.axaml",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\App.axaml",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-13T16:50:34.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "NotificationOverlay.axaml.cs",
+              "DocumentMoniker": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml.cs",
+              "RelativeDocumentMoniker": "AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml.cs",
+              "ToolTip": "D:\\AndroidApp\\AndroidApp\\AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml.cs",
+              "RelativeToolTip": "AndroidApp\\AndroidApp\\Views\\NotificationOverlay.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T17:05:43.039Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

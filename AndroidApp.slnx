@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AndroidApp/AndroidApp.Android/AndroidApp.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="AndroidApp/AndroidApp/AndroidApp.csproj" />
+</Solution>

@@ -1,0 +1,82 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             xmlns:views="using:AndroidApp.Views"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.MatrixPage"
+             x:DataType="vm:MatrixViewModel">
+    <Design.DataContext>
+        <vm:MatrixViewModel />
+    </Design.DataContext>
+
+    <UserControl.Styles>
+        <Style Selector="Button.w">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="Margin" Value="2" />
+        </Style>
+    </UserControl.Styles>
+
+    <Grid>
+        <Grid x:Name="Root" RowDefinitions="Auto,*" Margin="12">
+
+            <ScrollViewer x:Name="ControlsPanel" Grid.Row="0">
+                <StackPanel Spacing="6">
+                    <TextBlock Text="Матрица K(m, n)" FontSize="20" FontWeight="SemiBold"
+                               HorizontalAlignment="Center" />
+
+                    <UniformGrid Columns="2">
+                        <StackPanel Margin="0,0,4,0" Spacing="4">
+                            <TextBlock Text="Строк (m):" />
+                            <TextBox Text="{Binding RowsText}" />
+                        </StackPanel>
+                        <StackPanel Margin="4,0,0,0" Spacing="4">
+                            <TextBlock Text="Столбцов (n):" />
+                            <TextBox Text="{Binding ColumnsText}" />
+                        </StackPanel>
+                    </UniformGrid>
+
+                    <CheckBox Content="Шахматный порядок начинать с 1"
+                              IsChecked="{Binding StartWithOne}" />
+
+                    <UniformGrid Columns="2">
+                        <Button Classes="w" Content="Создать" Command="{Binding CreateMatrixCommand}" />
+                        <Button Classes="w" Content="Случайные" Command="{Binding FillRandomCommand}" />
+                        <Button Classes="w" Content="Шахматный" Command="{Binding FillChessboardCommand}" />
+                        <Button Classes="w" Content="Проверить" Command="{Binding CheckCommand}" />
+                    </UniformGrid>
+                    <Button Classes="w" Content="Очистить" Command="{Binding ClearCommand}" />
+
+                    <TextBlock Text="{Binding Info}" TextWrapping="Wrap" />
+                </StackPanel>
+            </ScrollViewer>
+
+            <ScrollViewer x:Name="MatrixPanel" Grid.Row="1"
+                          HorizontalScrollBarVisibility="Disabled"
+                          VerticalScrollBarVisibility="Auto">
+                <ItemsControl ItemsSource="{Binding Cells}" Margin="0,8,0,0">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid x:CompileBindings="False"
+                                         Columns="{Binding Columns}"
+                                         Rows="{Binding Rows}" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:CellViewModel">
+                            <TextBox Text="{Binding Text}"
+                                     TextAlignment="Center"
+                                     MinWidth="0"
+                                     Margin="2"
+                                     Padding="2,8" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Grid>
+
+        <views:NotificationOverlay />
+    </Grid>
+</UserControl>

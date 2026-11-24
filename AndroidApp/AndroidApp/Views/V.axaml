@@ -1,0 +1,99 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             xmlns:views="using:AndroidApp.Views"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.V"
+             x:DataType="vm:V_ViewModel">
+    <Design.DataContext>
+        <vm:V_ViewModel />
+    </Design.DataContext>
+
+    <Grid>
+        <DockPanel IsVisible="{Binding !IsSettingsOpen}">
+            <Menu DockPanel.Dock="Top">
+                <MenuItem Header="Действия">
+                    <MenuItem Header="Рассчитать" Command="{Binding CalculateAreaCommand}" />
+                    <MenuItem Header="Очистить" Command="{Binding ClearCommand}" />
+                    <MenuItem Header="Настройки" Command="{Binding OpenSettingsCommand}" />
+                </MenuItem>
+            </Menu>
+
+            <Border Background="{Binding PageBackground}">
+                <StackPanel Margin="16" Spacing="10" VerticalAlignment="Center">
+                    <TextBlock Text="{Binding PageTitle}"
+                               Foreground="{Binding PageForeground}"
+                               FontSize="{Binding PageFontSize}"
+                               FontWeight="Bold"
+                               TextWrapping="Wrap"
+                               HorizontalAlignment="Center" />
+
+                    <TextBlock Text="Длина ребра:"
+                               Foreground="{Binding PageForeground}"
+                               FontSize="{Binding PageFontSize}" />
+                    <TextBox Text="{Binding LengthEdge}" FontSize="{Binding PageFontSize}" />
+
+                    <Button Content="Рассчитать"
+                            Command="{Binding CalculateAreaCommand}"
+                            FontSize="{Binding PageFontSize}"
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center" />
+                    <Button Content="Очистить"
+                            Command="{Binding ClearCommand}"
+                            FontSize="{Binding PageFontSize}"
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center" />
+                    <Button Content="Настройки"
+                            Command="{Binding OpenSettingsCommand}"
+                            FontSize="{Binding PageFontSize}"
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center" />
+
+                    <TextBlock Text="Результат:"
+                               Foreground="{Binding PageForeground}"
+                               FontSize="{Binding PageFontSize}" />
+                    <TextBox Text="{Binding Area}" IsReadOnly="True"
+                             FontSize="{Binding PageFontSize}" />
+                </StackPanel>
+            </Border>
+        </DockPanel>
+
+        <ScrollViewer IsVisible="{Binding IsSettingsOpen}">
+            <StackPanel Margin="16" Spacing="10">
+                <TextBlock Text="Настройки" FontSize="20" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" />
+
+                <TextBlock Text="Заголовок:" />
+                <TextBox Text="{Binding DraftTitle}" />
+
+                <TextBlock Text="Цвет фона:" />
+                <ComboBox ItemsSource="{Binding BackgroundNames}"
+                          SelectedItem="{Binding DraftBackground}"
+                          HorizontalAlignment="Stretch" />
+
+                <TextBlock Text="Цвет текста:" />
+                <ComboBox ItemsSource="{Binding TextColorNames}"
+                          SelectedItem="{Binding DraftTextColor}"
+                          HorizontalAlignment="Stretch" />
+
+                <TextBlock Text="{Binding DraftFontSize, StringFormat='Размер шрифта: {0:0}'}" />
+                <Slider Minimum="12" Maximum="30"
+                        TickFrequency="1" IsSnapToTickEnabled="True"
+                        Value="{Binding DraftFontSize}" />
+
+                <Button Content="Применить"
+                        Command="{Binding ApplySettingsCommand}"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center" />
+                <Button Content="Отмена"
+                        Command="{Binding CloseSettingsCommand}"
+                        HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <views:NotificationOverlay />
+    </Grid>
+</UserControl>

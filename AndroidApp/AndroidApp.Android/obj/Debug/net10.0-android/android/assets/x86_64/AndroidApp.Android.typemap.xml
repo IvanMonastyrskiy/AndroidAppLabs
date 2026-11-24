@@ -1,0 +1,12 @@
+<api type="debug" assembly-name="AndroidApp.Android" mvid="bf5ce652c64c40a19595d2a64d048691">
+  <java-to-managed>
+    <entry java-name="crc6454b311c02fa31d12/Application" managed-name="AndroidApp.Android.Application, AndroidApp.Android" managed-type-token-id="33554439" />
+    <entry java-name="crc6454b311c02fa31d12/MainActivity" managed-name="AndroidApp.Android.MainActivity, AndroidApp.Android" managed-type-token-id="33554440" />
+    <entry java-name="crc6454b311c02fa31d12/NotificationActionReceiver" managed-name="AndroidApp.Android.NotificationActionReceiver, AndroidApp.Android" managed-type-token-id="33554441" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6454b311c02fa31d12/Application" managed-name="AndroidApp.Android.Application, AndroidApp.Android" managed-type-token-id="33554439" />
+    <entry java-name="crc6454b311c02fa31d12/MainActivity" managed-name="AndroidApp.Android.MainActivity, AndroidApp.Android" managed-type-token-id="33554440" />
+    <entry java-name="crc6454b311c02fa31d12/NotificationActionReceiver" managed-name="AndroidApp.Android.NotificationActionReceiver, AndroidApp.Android" managed-type-token-id="33554441" />
+  </managed-to-java>
+</api>

@@ -1,0 +1,85 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             xmlns:views="using:AndroidApp.Views"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.Game"
+             x:DataType="vm:GameViewModel">
+    <Design.DataContext>
+        <vm:GameViewModel />
+    </Design.DataContext>
+
+    <UserControl.Styles>
+        <Style Selector="Button.w">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+        </Style>
+    </UserControl.Styles>
+
+    <Grid>
+        <ScrollViewer>
+            <StackPanel Margin="16" Spacing="8">
+                <TextBlock Text="Пятнашки" FontSize="20" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" />
+
+                <UniformGrid Columns="2">
+                    <StackPanel Margin="0,0,4,0" Spacing="4">
+                        <TextBlock Text="Длина (столбцов):" />
+                        <TextBox Text="{Binding Length}" />
+                    </StackPanel>
+                    <StackPanel Margin="4,0,0,0" Spacing="4">
+                        <TextBlock Text="Высота (строк):" />
+                        <TextBox Text="{Binding Height}" />
+                    </StackPanel>
+                </UniformGrid>
+
+                <TextBlock Text="Своя расстановка (числа через пробел, 0 — пустая клетка):"
+                           TextWrapping="Wrap" />
+                <TextBox Text="{Binding CustomLayout}"
+                         Watermark="1 2 3 4 5 6 7 8 9 10 11 12 13 14 0 15" />
+
+                <Button Classes="w" Content="Случайное поле" Command="{Binding CreateRandomCommand}" />
+                <Button Classes="w" Content="Применить свою расстановку" Command="{Binding ApplyLayoutCommand}" />
+                <Button Classes="w" Content="Очистить поля ввода" Command="{Binding ClearCommand}" />
+
+                <TextBlock Text="{Binding Moves, StringFormat='Ходов: {0}'}" FontWeight="SemiBold" />
+
+                <ItemsControl ItemsSource="{Binding Tiles}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid x:CompileBindings="False"
+                                         Columns="{Binding Columns}"
+                                         Rows="{Binding Rows}" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:TileViewModel">
+                            <Button Content="{Binding Text}"
+                                    Command="{Binding PressCommand}"
+                                    Background="{Binding Background}"
+                                    Foreground="Black"
+                                    Height="64" Margin="2"
+                                    FontSize="22" FontWeight="Bold"
+                                    HorizontalAlignment="Stretch"
+                                    HorizontalContentAlignment="Center"
+                                    VerticalContentAlignment="Center" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Border Width="16" Height="16" Background="#A5D6A7" />
+                    <TextBlock Text="— можно сходить" />
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Border Width="16" Height="16" Background="#FFB74D" />
+                    <TextBlock Text="— последний ход" />
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+
+        <views:NotificationOverlay />
+    </Grid>
+</UserControl>

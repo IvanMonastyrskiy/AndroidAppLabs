@@ -1,0 +1,44 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.DialogsPage"
+             x:DataType="vm:DialogsViewModel">
+    <Design.DataContext>
+        <vm:DialogsViewModel />
+    </Design.DataContext>
+
+    <UserControl.Styles>
+        <Style Selector="Button.w">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+        </Style>
+    </UserControl.Styles>
+
+    <ScrollViewer>
+        <StackPanel Margin="16" Spacing="8">
+            <TextBlock Text="Диалоги" FontSize="20" FontWeight="SemiBold"
+                       HorizontalAlignment="Center" />
+
+            <TextBlock Text="AlertDialog" FontWeight="SemiBold" Margin="0,6,0,0" />
+            <Button Classes="w" Content="С тремя кнопками" Command="{Binding ShowAlertCommand}" />
+            <Button Classes="w" Content="Список" Command="{Binding ShowListCommand}" />
+            <Button Classes="w" Content="Выбор одного варианта" Command="{Binding ShowSingleChoiceCommand}" />
+            <Button Classes="w" Content="Выбор нескольких вариантов" Command="{Binding ShowMultiChoiceCommand}" />
+
+            <TextBlock Text="Дата и время" FontWeight="SemiBold" Margin="0,6,0,0" />
+            <Button Classes="w" Content="DatePickerDialog" Command="{Binding ShowDateCommand}" />
+            <Button Classes="w" Content="TimePickerDialog" Command="{Binding ShowTimeCommand}" />
+
+            <TextBlock Text="Свой диалог" FontWeight="SemiBold" Margin="0,6,0,0" />
+            <Button Classes="w" Content="Custom Dialog" Command="{Binding ShowCustomCommand}" />
+
+            <TextBlock Text="Результат:" FontWeight="SemiBold" Margin="0,10,0,0" />
+            <Border Padding="12" CornerRadius="8" Background="#18808080">
+                <TextBlock Text="{Binding Result}" TextWrapping="Wrap" />
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

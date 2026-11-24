@@ -1,0 +1,25 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:views="using:AndroidApp.Views"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.MainView">
+    <UserControl.Styles>
+        <Style Selector="TabItem">
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="Padding" Value="8,6" />
+        </Style>
+    </UserControl.Styles>
+
+    <TabControl TabStripPlacement="Bottom">
+        <TabItem Header="Игра"><views:Game /></TabItem>
+        <TabItem Header="Расчёт"><views:V /></TabItem>
+        <TabItem Header="Матрица"><views:MatrixPage /></TabItem>
+        <TabItem Header="Уведомл."><views:NotificationsPage /></TabItem>
+         <TabItem Header="Небо"><views:SkyPage /></TabItem>
+        <TabItem Header="Карта"><views:MapsPage /></TabItem>
+        <TabItem Header="Диалоги"><views:DialogsPage /></TabItem>
+        <TabItem Header="Магазин"><views:ProductsPage /></TabItem>
+    </TabControl>
+</UserControl>

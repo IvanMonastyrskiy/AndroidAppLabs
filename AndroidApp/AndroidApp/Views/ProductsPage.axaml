@@ -1,0 +1,61 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="700"
+             x:Class="AndroidApp.Views.ProductsPage"
+             x:DataType="vm:ProductsViewModel">
+    <Design.DataContext>
+        <vm:ProductsViewModel />
+    </Design.DataContext>
+
+    <Grid RowDefinitions="Auto,*,Auto,Auto" Margin="12">
+
+        <TextBlock Grid.Row="0" Text="Магазин" FontSize="20" FontWeight="SemiBold"
+                   HorizontalAlignment="Center" Margin="0,0,0,8" />
+
+        <ListBox Grid.Row="1" ItemsSource="{Binding Products}">
+            <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:ProductViewModel">
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12" Margin="2">
+
+                        <Grid Width="72" Height="72">
+                            <Border Background="{Binding Tint}" CornerRadius="12">
+                                <TextBlock Text="{Binding Emoji}" FontSize="36"
+                                           IsVisible="{Binding NoImage}"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center" />
+                            </Border>
+                            <Image Source="{Binding Image}" Stretch="UniformToFill" />
+                        </Grid>
+
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                            <TextBlock Text="{Binding Name}" FontWeight="SemiBold" />
+                            <TextBlock Text="{Binding PriceText}" Opacity="0.7" />
+                        </StackPanel>
+
+                        <CheckBox Grid.Column="2" Content="В корзину"
+                                  IsChecked="{Binding InCart}"
+                                  VerticalAlignment="Center" />
+                    </Grid>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <Button Grid.Row="2" Content="{Binding CartText}"
+                Command="{Binding ToggleCartCommand}"
+                Margin="0,8,0,0"
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" />
+
+        <Border Grid.Row="3" IsVisible="{Binding IsCartOpen}"
+                Margin="0,8,0,0" Padding="12" CornerRadius="8" Background="#18808080">
+            <StackPanel Spacing="8">
+                <TextBlock Text="{Binding CartContent}" TextWrapping="Wrap" />
+                <Button Content="Очистить корзину"
+                        Command="{Binding ClearCartCommand}"
+                        HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
