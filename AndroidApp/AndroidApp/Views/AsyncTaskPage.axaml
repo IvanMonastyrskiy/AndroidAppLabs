@@ -35,7 +35,7 @@
                         </StackPanel>
                         <Button Content="Сбросить"
                                 Command="{Binding ResetCommand}"
-                                IsEnabled="{Binding IsRunning, Converter={x:Static BooleanConverters.Not}}"/>
+                                IsEnabled="{Binding IsRunning}"/>
                     </StackPanel>
                 </Border>
 
