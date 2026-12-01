@@ -1,0 +1,25 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.FragmentsPage">
+    <Grid RowDefinitions="Auto,*">
+        <StackPanel Grid.Row="0" Margin="16" Spacing="8">
+            <TextBlock Text="Программное создание компонентов"
+                       FontSize="21" FontWeight="SemiBold"
+                       HorizontalAlignment="Center"/>
+            <TextBlock TextWrapping="Wrap">
+                В Avalonia нет Android Fragment. В этой работе показан похожий подход: отдельные UserControl программно создаются и помещаются в общий контейнер, а затем заменяются или удаляются.
+            </TextBlock>
+            <WrapPanel HorizontalAlignment="Center">
+                <Button Content="Фрагмент 1" Click="ShowFirst_Click" Margin="3"/>
+                <Button Content="Фрагмент 2" Click="ShowSecond_Click" Margin="3"/>
+                <Button Content="Фрагмент 3" Click="ShowThird_Click" Margin="3"/>
+                <Button Content="Удалить" Click="Remove_Click" Margin="3"/>
+            </WrapPanel>
+        </StackPanel>
+
+        <Border Grid.Row="1" Margin="16,4,16,16" Padding="12"
+                CornerRadius="10" BorderBrush="#66808080" BorderThickness="1">
+            <ContentControl x:Name="FragmentHost"/>
+        </Border>
+    </Grid>
+</UserControl>

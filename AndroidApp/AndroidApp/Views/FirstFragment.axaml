@@ -1,0 +1,12 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.FirstFragment">
+    <StackPanel Spacing="10" VerticalAlignment="Center">
+        <TextBlock Text="Первый фрагмент" FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="Привет! Это первый независимый компонент интерфейса."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+        <TextBlock Text="Он создан программно и размещён в контейнере страницы."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+    </StackPanel>
+</UserControl>

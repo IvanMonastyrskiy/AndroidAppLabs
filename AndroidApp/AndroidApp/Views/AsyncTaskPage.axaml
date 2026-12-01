@@ -1,0 +1,52 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:AndroidApp.ViewModels"
+             xmlns:views="using:AndroidApp.Views"
+             x:Class="AndroidApp.Views.AsyncTaskPage"
+             x:DataType="vm:AsyncTaskViewModel">
+    <Grid>
+        <ScrollViewer>
+            <StackPanel Margin="16" Spacing="12">
+                <TextBlock Text="Асинхронная фоновая задача"
+                           FontSize="21" FontWeight="SemiBold"
+                           HorizontalAlignment="Center"/>
+                <TextBlock TextWrapping="Wrap">
+                    Пример работы, аналогичной Android AsyncTask. Задача выполняется асинхронно, а время её выполнения выбирается случайным образом.
+                </TextBlock>
+
+                <Border Padding="14" CornerRadius="10"
+                        BorderThickness="1" BorderBrush="#66808080">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="Состояние задачи" FontWeight="SemiBold"/>
+                        <TextBlock Text="{Binding Status}" TextWrapping="Wrap"/>
+                        <ProgressBar Minimum="0" Maximum="100"
+                                     Value="{Binding Progress}" Height="12"/>
+                        <TextBlock Text="{Binding Progress, StringFormat='Выполнено: {0}%'}"
+                                   HorizontalAlignment="Center"/>
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button Content="Запустить задачу"
+                                    Command="{Binding StartTaskCommand}"
+                                    Classes="accent"
+                                    HorizontalAlignment="Stretch"/>
+                            <Button Content="Отменить"
+                                    Command="{Binding CancelTaskCommand}"
+                                    IsEnabled="{Binding IsRunning}"
+                                    HorizontalAlignment="Stretch"/>
+                        </StackPanel>
+                        <Button Content="Сбросить"
+                                Command="{Binding ResetCommand}"
+                                IsEnabled="{Binding IsRunning, Converter={x:Static BooleanConverters.Not}}"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Padding="14" CornerRadius="10" Background="#18808080">
+                    <StackPanel Spacing="6">
+                        <TextBlock Text="Результат" FontWeight="SemiBold"/>
+                        <TextBlock Text="{Binding Result}" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+        <views:NotificationOverlay/>
+    </Grid>
+</UserControl>

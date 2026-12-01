@@ -1,0 +1,12 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.SecondFragment">
+    <StackPanel Spacing="10" VerticalAlignment="Center">
+        <TextBlock Text="Второй фрагмент" FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="Содержимое второго компонента отличается от первого."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+        <TextBlock Text="При выборе кнопки текущий компонент заменяется новым."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+    </StackPanel>
+</UserControl>

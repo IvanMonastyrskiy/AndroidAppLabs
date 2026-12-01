@@ -1,0 +1,12 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.ThirdFragment">
+    <StackPanel Spacing="10" VerticalAlignment="Center">
+        <TextBlock Text="Третий фрагмент" FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="Это ещё один самостоятельный элемент интерфейса."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+        <TextBlock Text="Компоненты можно повторно использовать в разных страницах приложения."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+    </StackPanel>
+</UserControl>
