@@ -25,6 +25,8 @@ public class MainActivity : AvaloniaMainActivity
 
         PlatformServices.Dialogs = new AndroidDialogService(this);
 
+        PlatformServices.RandomNumbers = new RandomNumberServiceClient(this);
+
         base.OnCreate(savedInstanceState);
     }
 }
