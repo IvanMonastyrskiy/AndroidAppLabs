@@ -1,45 +1,24 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="AndroidApp.Views.MediaPlayerPage">
-    <Grid RowDefinitions="Auto,Auto,*,Auto">
-        <StackPanel Grid.Row="0" Margin="16" Spacing="8">
-            <TextBlock Text="Медиаплеер" FontSize="21" FontWeight="SemiBold"
-                       HorizontalAlignment="Center"/>
-            <TextBlock Text="Добавьте аудиофайлы с устройства, выберите трек и управляйте воспроизведением."
-                       TextWrapping="Wrap"/>
-            <Button Content="Добавить аудиофайлы" Click="AddTracks_Click"/>
-        </StackPanel>
-
-        <Border Grid.Row="1" Margin="16,0,16,8" Padding="12"
-                CornerRadius="8" BorderBrush="#66808080" BorderThickness="1">
-            <StackPanel Spacing="8">
-                <TextBlock x:Name="CurrentTrackText" Text="Трек не выбран"
-                           FontWeight="SemiBold" TextWrapping="Wrap"/>
-                <Slider x:Name="SeekSlider" Minimum="0" Maximum="100"
-                        PointerPressed="SeekSlider_PointerPressed"
-                        PointerReleased="SeekSlider_PointerReleased"/>
-                <Grid ColumnDefinitions="*,*">
-                    <TextBlock x:Name="CurrentTimeText" Grid.Column="0" Text="00:00"/>
-                    <TextBlock x:Name="DurationText" Grid.Column="1" Text="00:00"
-                               HorizontalAlignment="Right"/>
-                </Grid>
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="8">
-                    <Button Content="Предыдущий" Click="Previous_Click"/>
-                    <Button x:Name="PlayPauseButton" Content="Воспроизвести"
-                            Click="PlayPause_Click" Classes="accent"/>
-                    <Button Content="Следующий" Click="Next_Click"/>
-                </StackPanel>
-                <TextBlock x:Name="StatusText" Text="Ожидание" TextWrapping="Wrap"/>
+    <StackPanel Margin="20" Spacing="16"
+                VerticalAlignment="Center">
+        <TextBlock Text="Медиаплеер" FontSize="22" FontWeight="SemiBold"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="Выберите аудиофайл на устройстве и запустите воспроизведение."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+        <Button Content="Выбрать аудиофайл" Click="ChooseAudio_Click"/>
+        <Border Padding="12" CornerRadius="8"
+                BorderBrush="#66808080" BorderThickness="1">
+            <StackPanel Spacing="12">
+                <TextBlock x:Name="SelectedFileText" Text="Файл не выбран"
+                           TextWrapping="Wrap" HorizontalAlignment="Center"/>
+                <Button x:Name="PlayPauseButton" Content="Воспроизвести"
+                        Click="PlayPause_Click" IsEnabled="False"
+                        HorizontalAlignment="Stretch"/>
+                <TextBlock x:Name="StatusText" Text="Ожидание"
+                           TextWrapping="Wrap" HorizontalAlignment="Center"/>
             </StackPanel>
         </Border>
-
-        <StackPanel Grid.Row="2" Margin="16,0,16,8" Spacing="6">
-            <TextBlock Text="Список воспроизведения" FontWeight="SemiBold"/>
-            <ListBox x:Name="TrackList"
-                     SelectionChanged="TrackList_SelectionChanged"/>
-        </StackPanel>
-        <TextBlock Grid.Row="3" Margin="16,0,16,12"
-                   Text="Поддерживаемые форматы зависят от установленного мультимедийного движка VLC."
-                   FontSize="11" Opacity="0.7" TextWrapping="Wrap"/>
-    </Grid>
+    </StackPanel>
 </UserControl>
