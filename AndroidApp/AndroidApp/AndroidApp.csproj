@@ -18,6 +18,5 @@
     </PackageReference>
     <PackageReference Include="CommunityToolkit.Mvvm" />
     <PackageReference Include="LibVLCSharp" />
-    <PackageReference Include="VideoLAN.LibVLC.Windows" />
   </ItemGroup>
 </Project>
