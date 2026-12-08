@@ -25,9 +25,9 @@ public sealed class AudioTrack
 public partial class MediaPlayerPage : UserControl
 {
     private readonly ObservableCollection<AudioTrack> _tracks = new();
-    private readonly LibVLC _libVLC;
-    private readonly MediaPlayer _mediaPlayer;
-    private readonly DispatcherTimer _timer;
+    private readonly LibVLC? _libVLC;
+    private readonly MediaPlayer? _mediaPlayer;
+    private readonly DispatcherTimer? _timer;
     private Media? _currentMedia;
     private int _currentTrackIndex = -1;
     private bool _isSeeking;
@@ -38,14 +38,24 @@ public partial class MediaPlayerPage : UserControl
     {
         InitializeComponent();
         DataContext = this;
-        Core.Initialize();
-        _libVLC = new LibVLC();
-        _mediaPlayer = new MediaPlayer(_libVLC);
-        _mediaPlayer.EndReached += MediaPlayer_EndReached;
-        _mediaPlayer.EncounteredError += MediaPlayer_EncounteredError;
-        _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) };
-        _timer.Tick += UpdatePlaybackPosition;
-        _timer.Start();
+        // Нативный VLC-пакет подключён только для Windows Desktop.
+        // На Android его инициализация приводила к аварийному завершению приложения.
+        if (OperatingSystem.IsWindows())
+        {
+            Core.Initialize();
+            _libVLC = new LibVLC();
+            _mediaPlayer = new MediaPlayer(_libVLC);
+            _mediaPlayer.EndReached += MediaPlayer_EndReached;
+            _mediaPlayer.EncounteredError += MediaPlayer_EncounteredError;
+            _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) };
+            _timer.Tick += UpdatePlaybackPosition;
+            _timer.Start();
+        }
+        else
+        {
+            StatusText.Text = "Медиаплеер VLC пока доступен только в Windows-версии приложения.";
+            PlayPauseButton.IsEnabled = false;
+        }
     }
 
     private async void AddTracks_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
@@ -65,6 +75,12 @@ public partial class MediaPlayerPage : UserControl
                 }
             ]
         });
+
+        if (_mediaPlayer == null || _libVLC == null)
+        {
+            StatusText.Text = "Воспроизведение доступно только в Windows-версии приложения.";
+            return;
+        }
 
         foreach (var file in files)
         {
@@ -88,6 +104,7 @@ public partial class MediaPlayerPage : UserControl
 
     private void PlayTrack(int index)
     {
+        if (_mediaPlayer == null || _libVLC == null) return;
         if (index < 0 || index >= _tracks.Count) return;
 
         try
@@ -119,6 +136,12 @@ public partial class MediaPlayerPage : UserControl
 
     private void PlayPause_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        if (_mediaPlayer == null)
+        {
+            StatusText.Text = "Медиаплеер VLC пока доступен только в Windows-версии приложения.";
+            return;
+        }
+
         if (_currentMedia == null)
         {
             if (_tracks.Count > 0) PlayTrack(Math.Max(0, _currentTrackIndex));
@@ -142,12 +165,14 @@ public partial class MediaPlayerPage : UserControl
 
     private void Next_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        if (_mediaPlayer == null) return;
         if (_currentTrackIndex < _tracks.Count - 1)
             TrackList.SelectedIndex = _currentTrackIndex + 1;
     }
 
     private void Previous_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        if (_mediaPlayer == null) return;
         if (_currentTrackIndex > 0)
             TrackList.SelectedIndex = _currentTrackIndex - 1;
     }
@@ -157,13 +182,13 @@ public partial class MediaPlayerPage : UserControl
     private void SeekSlider_PointerReleased(object? sender, PointerReleasedEventArgs e)
     {
         _isSeeking = false;
-        if (_currentMedia != null && _mediaPlayer.Length > 0)
+        if (_currentMedia != null && _mediaPlayer != null && _mediaPlayer.Length > 0)
             _mediaPlayer.Time = (long)SeekSlider.Value;
     }
 
     private void UpdatePlaybackPosition(object? sender, EventArgs e)
     {
-        if (_currentMedia == null || _isSeeking) return;
+        if (_currentMedia == null || _mediaPlayer == null || _isSeeking) return;
         var duration = _mediaPlayer.Length;
         if (duration <= 0) return;
 
@@ -177,6 +202,7 @@ public partial class MediaPlayerPage : UserControl
     {
         Dispatcher.UIThread.Post(() =>
         {
+            if (_mediaPlayer == null) return;
             if (_currentTrackIndex < _tracks.Count - 1)
                 TrackList.SelectedIndex = _currentTrackIndex + 1;
             else
