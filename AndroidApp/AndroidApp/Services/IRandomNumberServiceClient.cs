@@ -1,3 +1,5 @@
+using System;
+
 namespace AndroidApp.Services;
 
 public interface IRandomNumberServiceClient
