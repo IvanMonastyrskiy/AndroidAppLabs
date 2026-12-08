@@ -1,0 +1,40 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.DatabasePage">
+    <ScrollViewer>
+        <StackPanel Margin="16" Spacing="10">
+            <TextBlock Text="Работа с базой данных SQLite" FontSize="21"
+                       FontWeight="SemiBold" HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Имя записи" FontWeight="SemiBold"/>
+            <TextBox x:Name="NameTextBox" Watermark="Введите имя"/>
+
+            <WrapPanel Spacing="8">
+                <Button Content="Добавить" Click="AddButton_Click" Classes="accent"/>
+                <Button Content="Изменить" Click="UpdateButton_Click"/>
+                <Button Content="Удалить" Click="DeleteButton_Click"/>
+            </WrapPanel>
+
+            <TextBlock Text="Сортировка" FontWeight="SemiBold" Margin="0,8,0,0"/>
+            <ComboBox x:Name="SortFieldCombo" SelectedIndex="0">
+                <ComboBoxItem Content="По ID"/>
+                <ComboBoxItem Content="По имени"/>
+            </ComboBox>
+            <CheckBox x:Name="DescendingCheckBox" Content="По убыванию"/>
+            <Button Content="Показать записи" Click="ShowButton_Click"/>
+
+            <TextBlock Text="Записи в базе данных" FontWeight="SemiBold" Margin="0,8,0,0"/>
+            <ListBox x:Name="RecordsListBox" MinHeight="220"
+                     SelectionChanged="RecordsListBox_SelectionChanged">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding DisplayText}" Margin="6"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+            <TextBlock x:Name="StatusText" Text="База данных готова"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
