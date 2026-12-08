@@ -10,6 +10,18 @@ using LibVLCSharp.Shared;
 
 namespace AndroidApp.Views;
 
+public sealed class AudioTrack
+{
+    public string Name { get; }
+    public string Path { get; }
+
+    public AudioTrack(string name, string path)
+    {
+        Name = name;
+        Path = path;
+    }
+}
+
 public partial class MediaPlayerPage : UserControl
 {
     private readonly ObservableCollection<AudioTrack> _tracks = new();
@@ -20,15 +32,17 @@ public partial class MediaPlayerPage : UserControl
     private int _currentTrackIndex = -1;
     private bool _isSeeking;
 
+    public ObservableCollection<AudioTrack> Tracks => _tracks;
+
     public MediaPlayerPage()
     {
         InitializeComponent();
+        DataContext = this;
         Core.Initialize();
         _libVLC = new LibVLC();
         _mediaPlayer = new MediaPlayer(_libVLC);
         _mediaPlayer.EndReached += MediaPlayer_EndReached;
         _mediaPlayer.EncounteredError += MediaPlayer_EncounteredError;
-        TrackList.ItemsSource = _tracks;
         _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) };
         _timer.Tick += UpdatePlaybackPosition;
         _timer.Start();
@@ -182,12 +196,5 @@ public partial class MediaPlayerPage : UserControl
     {
         var time = TimeSpan.FromMilliseconds(Math.Max(0, milliseconds));
         return time.TotalHours >= 1 ? time.ToString(@"h\:mm\:ss") : time.ToString(@"mm\:ss");
-    }
-
-    private sealed class AudioTrack
-    {
-        public string Name { get; }
-        public string Path { get; }
-        public AudioTrack(string name, string path) { Name = name; Path = path; }
     }
 }
