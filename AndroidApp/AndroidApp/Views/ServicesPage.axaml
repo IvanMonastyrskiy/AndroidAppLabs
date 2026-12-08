@@ -1,0 +1,24 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.ServicesPage">
+    <StackPanel Margin="20" Spacing="16"
+                VerticalAlignment="Center">
+        <TextBlock Text="Работа с Android-сервисом"
+                   FontSize="22" FontWeight="SemiBold"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="Сервис генерирует случайное число от 0 до 99."
+                   TextWrapping="Wrap" HorizontalAlignment="Center"/>
+        <Button x:Name="GenerateButton"
+                Content="Сгенерировать число"
+                Click="GenerateButton_Click"
+                HorizontalAlignment="Stretch"/>
+        <TextBlock x:Name="NumberText"
+                   Text="Результат: —"
+                   FontSize="26" FontWeight="SemiBold"
+                   HorizontalAlignment="Center"/>
+        <TextBlock x:Name="StatusText"
+                   Text="Подключение к сервису..."
+                   TextWrapping="Wrap"
+                   HorizontalAlignment="Center"/>
+    </StackPanel>
+</UserControl>
