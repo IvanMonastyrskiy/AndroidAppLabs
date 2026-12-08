@@ -11,9 +11,9 @@ public class RandomNumberServiceClient : Java.Lang.Object, IRandomNumberServiceC
     private readonly Activity _activity;
     private readonly ServiceConnectionHandler _connection;
     private RandomNumberService? _service;
-    private bool _isBound;
+    private bool _bindRequested;
 
-    public bool IsBound => _isBound;
+    public bool IsBound => _service != null;
 
     public event Action<bool>? ConnectionChanged;
 
@@ -25,22 +25,22 @@ public class RandomNumberServiceClient : Java.Lang.Object, IRandomNumberServiceC
 
     public void Bind()
     {
-        if (_isBound)
+        if (_bindRequested)
             return;
 
         var intent = new Intent(_activity, typeof(RandomNumberService));
-        _isBound = _activity.BindService(intent, _connection, Android.Content.Bind.AutoCreate);
-        if (!_isBound)
+        _bindRequested = _activity.BindService(intent, _connection, Android.Content.Bind.AutoCreate);
+        if (!_bindRequested)
             ConnectionChanged?.Invoke(false);
     }
 
     public void Unbind()
     {
-        if (!_isBound)
+        if (!_bindRequested)
             return;
 
         _activity.UnbindService(_connection);
-        _isBound = false;
+        _bindRequested = false;
         _service = null;
         ConnectionChanged?.Invoke(false);
     }
