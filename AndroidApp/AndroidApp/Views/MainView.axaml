@@ -25,5 +25,6 @@
         <TabItem Header="Плеер"><views:MediaPlayerPage /></TabItem>
         <TabItem Header="Файлы"><views:FilesPage /></TabItem>
         <TabItem Header="SQLite"><views:DatabasePage /></TabItem>
+        <TabItem Header="Сервисы"><views:ServicesPage /></TabItem>
     </TabControl>
 </UserControl>
