@@ -9,9 +9,9 @@ namespace AndroidApp.Views;
 
 public partial class DatabasePage : UserControl
 {
-    private readonly ObservableCollection<DbItem> _records = new();
+    private readonly ObservableCollection<DatabaseItem> _records = new();
     private readonly string _connectionString;
-    private DbItem? _selectedItem;
+    private DatabaseItem? _selectedItem;
 
     public DatabasePage()
     {
@@ -169,7 +169,7 @@ public partial class DatabasePage : UserControl
         using var reader = command.ExecuteReader();
         while (reader.Read())
         {
-            _records.Add(new DbItem
+            _records.Add(new DatabaseItem
             {
                 Id = reader.GetInt64(0),
                 Name = reader.GetString(1)
@@ -181,15 +181,16 @@ public partial class DatabasePage : UserControl
 
     private void RecordsListBox_SelectionChanged(object? sender, SelectionChangedEventArgs e)
     {
-        _selectedItem = RecordsListBox.SelectedItem as DbItem;
+        _selectedItem = RecordsListBox.SelectedItem as DatabaseItem;
         if (_selectedItem != null)
             NameTextBox.Text = _selectedItem.Name;
     }
 
-    private class DbItem
-    {
+}
+
+public class DatabaseItem
+{
         public long Id { get; set; }
         public string Name { get; set; } = string.Empty;
-        public string DisplayText => $"{Name} (ID: {Id})";
-    }
+    public string DisplayText => $"{Name} (ID: {Id})";
 }
