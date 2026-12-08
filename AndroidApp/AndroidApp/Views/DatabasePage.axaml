@@ -1,5 +1,6 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:views="using:AndroidApp.Views"
              x:Class="AndroidApp.Views.DatabasePage">
     <ScrollViewer>
         <StackPanel Margin="16" Spacing="10">
@@ -27,7 +28,7 @@
             <ListBox x:Name="RecordsListBox" MinHeight="220"
                      SelectionChanged="RecordsListBox_SelectionChanged">
                 <ListBox.ItemTemplate>
-                    <DataTemplate>
+                    <DataTemplate x:DataType="views:DatabaseItem">
                         <TextBlock Text="{Binding DisplayText}" Margin="6"/>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
