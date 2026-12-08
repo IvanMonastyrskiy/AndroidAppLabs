@@ -1,6 +1,5 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:views="using:AndroidApp.Views"
              x:Class="AndroidApp.Views.MediaPlayerPage">
     <Grid RowDefinitions="Auto,Auto,*,Auto">
         <StackPanel Grid.Row="0" Margin="16" Spacing="8">
@@ -36,15 +35,9 @@
 
         <StackPanel Grid.Row="2" Margin="16,0,16,8" Spacing="6">
             <TextBlock Text="Список воспроизведения" FontWeight="SemiBold"/>
-            <ListBox x:Name="TrackList" ItemsSource="{Binding Tracks}"
-                     SelectionChanged="TrackList_SelectionChanged">
-                <ListBox.ItemTemplate>
-                    <DataTemplate x:DataType="views:AudioTrack">
-                        <TextBlock Text="{Binding Name}" Margin="6"
-                                   TextTrimming="CharacterEllipsis"/>
-                    </DataTemplate>
-                </ListBox.ItemTemplate>
-            </ListBox>
+            <ListBox x:Name="TrackList"
+                     SelectionChanged="TrackList_SelectionChanged"/>
+  </ListBox>
         </StackPanel>
         <TextBlock Grid.Row="3" Margin="16,0,16,12"
                    Text="Поддерживаемые форматы зависят от установленного мультимедийного движка VLC."

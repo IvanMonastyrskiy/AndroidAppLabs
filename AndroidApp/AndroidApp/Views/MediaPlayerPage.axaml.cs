@@ -20,6 +20,8 @@ public sealed class AudioTrack
         Name = name;
         Path = path;
     }
+
+    public override string ToString() => Name;
 }
 
 public partial class MediaPlayerPage : UserControl
@@ -38,6 +40,7 @@ public partial class MediaPlayerPage : UserControl
     {
         InitializeComponent();
         DataContext = this;
+        TrackList.ItemsSource = _tracks;
         // Нативный VLC-пакет подключён только для Windows Desktop.
         // На Android его инициализация приводила к аварийному завершению приложения.
         if (OperatingSystem.IsWindows())
