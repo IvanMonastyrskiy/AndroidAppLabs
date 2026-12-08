@@ -1,0 +1,28 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AndroidApp.Views.FilesPage">
+    <ScrollViewer>
+        <StackPanel Margin="16" Spacing="10">
+            <TextBlock Text="Работа с файлами" FontSize="21" FontWeight="SemiBold"
+                       HorizontalAlignment="Center"/>
+            <TextBlock Text="Введите текст, сохраните его в текстовый файл, а затем выберите файл для чтения."
+                       TextWrapping="Wrap"/>
+
+            <TextBlock Text="Текст для сохранения" FontWeight="SemiBold"/>
+            <TextBox x:Name="InputTextBox" AcceptsReturn="True" TextWrapping="Wrap"
+                     MinHeight="130" Watermark="Введите текст..."/>
+
+            <Button Content="Сохранить в файл" Click="SaveButton_Click"
+                    Classes="accent"/>
+            <Button Content="Открыть файл" Click="LoadButton_Click"/>
+
+            <TextBlock Text="Содержимое выбранного файла" FontWeight="SemiBold"
+                       Margin="0,8,0,0"/>
+            <TextBox x:Name="LoadedTextBox" AcceptsReturn="True" TextWrapping="Wrap"
+                     MinHeight="150" IsReadOnly="True"
+                     Watermark="Здесь появится содержимое файла"/>
+
+            <TextBlock x:Name="StatusText" Text="Ожидание действий" TextWrapping="Wrap"/>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

@@ -11,7 +11,6 @@
             <Setter Property="Padding" Value="8,6" />
         </Style>
     </UserControl.Styles>
-
     <TabControl TabStripPlacement="Bottom">
         <TabItem Header="Игра"><views:Game /></TabItem>
         <TabItem Header="Расчёт"><views:V /></TabItem>
@@ -23,5 +22,7 @@
         <TabItem Header="Магазин"><views:ProductsPage /></TabItem>
         <TabItem Header="AsyncTask"><views:AsyncTaskPage /></TabItem>
         <TabItem Header="Фрагменты"><views:FragmentsPage /></TabItem>
+        <TabItem Header="Плеер"><views:MediaPlayerPage /></TabItem>
+        <TabItem Header="Файлы"><views:FilesPage /></TabItem>
     </TabControl>
 </UserControl>
