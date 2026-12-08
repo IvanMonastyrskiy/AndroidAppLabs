@@ -1,7 +1,7 @@
 using AndroidApp.Services;
+using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
-using Avalonia.VisualTree;
 
 namespace AndroidApp.Views;
 
