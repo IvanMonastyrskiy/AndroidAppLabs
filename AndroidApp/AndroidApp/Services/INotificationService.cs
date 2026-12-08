@@ -20,5 +20,6 @@ namespace AndroidApp.Services
         public static INotificationService? Notifications { get; set; }
         public static IMapPlatform? Map { get; set; }
         public static IDialogService? Dialogs { get; set; }
+        public static IRandomNumberServiceClient? RandomNumbers { get; set; }
     }
 }
