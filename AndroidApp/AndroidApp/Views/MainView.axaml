@@ -24,5 +24,6 @@
         <TabItem Header="Фрагменты"><views:FragmentsPage /></TabItem>
         <TabItem Header="Плеер"><views:MediaPlayerPage /></TabItem>
         <TabItem Header="Файлы"><views:FilesPage /></TabItem>
+        <TabItem Header="SQLite"><views:DatabasePage /></TabItem>
     </TabControl>
 </UserControl>
