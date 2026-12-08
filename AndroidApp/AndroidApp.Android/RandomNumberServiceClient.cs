@@ -1,6 +1,8 @@
+using Android.App;
 using Android.Content;
 using Android.OS;
 using AndroidApp.Services;
+using System;
 
 namespace AndroidApp.Android;
 
@@ -27,7 +29,7 @@ public class RandomNumberServiceClient : Java.Lang.Object, IRandomNumberServiceC
             return;
 
         var intent = new Intent(_activity, typeof(RandomNumberService));
-        _isBound = _activity.BindService(intent, _connection, Bind.AutoCreate);
+        _isBound = _activity.BindService(intent, _connection, Android.Content.Bind.AutoCreate);
         if (!_isBound)
             ConnectionChanged?.Invoke(false);
     }
