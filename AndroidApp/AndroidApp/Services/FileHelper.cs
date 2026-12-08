@@ -1,5 +1,4 @@
 using System.IO;
-using System.Text;
 using System.Threading.Tasks;
 using Avalonia.Platform.Storage;
 
@@ -24,7 +23,7 @@ public static class FileHelper
     public static async Task<string> ReadFromFileAsync(IStorageFile file)
     {
         await using var stream = await file.OpenReadAsync();
-        using var reader = new StreamReader(stream, Encoding.UTF8);
+        using var reader = new StreamReader(stream);
         return await reader.ReadToEndAsync();
     }
 }
